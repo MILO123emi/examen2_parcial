@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Course;
 use Illuminate\Http\Request;
+use Inertia\Inertia;
 
 class CourseController extends Controller
 {
@@ -12,9 +13,8 @@ class CourseController extends Controller
      */
     public function index()
     {
-        //
+        //}
     }
-
     /**
      * Show the form for creating a new resource.
      */
@@ -37,6 +37,7 @@ class CourseController extends Controller
     public function show(Course $course)
     {
         //
+
     }
 
     /**

@@ -103,21 +103,26 @@ const showingNavigationDropdown = ref(false)
                     title="Dashboard"
                     :to="route('dashboard')"
                 />
+                <Link :href="route('pagina-uno.index')">
                 <v-list-item
                     prepend-icon="mdi-folder"
                     title="My Files"
                     :to="route('dashboard')"
                 />
+                </Link>
                 <v-list-item
                     prepend-icon="mdi-account-multiple"
                     title="Shared"
                     :to="route('dashboard')"
                 />
-                <v-list-item
-                    prepend-icon="mdi-star"
-                    title="Starred"
+                <Link :href="route('cursos.index')">
+                    <v-list-item
+                    prepend-icon="mdi-pencil"
+                    title="Cursos"
                     :to="route('dashboard')"
                 />
+                </Link>
+
             </v-list>
         </v-navigation-drawer>
 

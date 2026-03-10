@@ -35,4 +35,22 @@ Route::middleware('auth')->group(function () {
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 });
 
+
+Route::get('/PaginaUno/index.vue', function () {
+    return Inertia::render('PaginaUno/index');
+})->middleware(['auth', 'verified'])->name('pagina-uno.index');
+
+
+Route::get('/Cursos/index.vue', function () {
+    return Inertia::render('Cursos/index');
+})->middleware(['auth', 'verified'])->name('cursos.index');
+
+
+
+Route::get('/Cursos/create.vue', function () {
+    return Inertia::render('Cursos/create');
+})->middleware(['auth', 'verified'])->name('cursos.create');
+
+
+
 require __DIR__.'/auth.php';
